@@ -3,7 +3,7 @@
   <img src="images/banner.webp" width="100%" alt="Minseo Kim. I build web apps with AI coding tools, for people who don't code. Beside it, two of the apps: One-Screen Dashboard on a computer and Oegil on a phone.">
 </picture></p>
 
-I'm finishing a degree in English linguistics and language technology at Hankuk University of Foreign Studies in Seoul, and I used to teach English. Now I plan web apps, direct AI tools (mostly Claude Code) to write them, watch where people get stuck, and fix that.
+I'm finishing a degree in English linguistics and language technology at Hankuk University of Foreign Studies in Seoul, and I used to teach English. Now I plan web apps, direct AI tools to write them, watch where people get stuck, and fix that.
 
 English and Korean, both native · [LinkedIn](https://www.linkedin.com/in/dmskim)
 
