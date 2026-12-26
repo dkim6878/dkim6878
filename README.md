@@ -18,7 +18,7 @@ Tasks, classes, weather and a budget on one screen. You type a sentence in Engli
 
 The first version passed all of its automated tests, then told a real person "Got it" and saved nothing. So I put together 60 test conversations and redesigned how it holds an unfinished entry until you've answered its question. It went from passing 38 of them to 57. When four people tried the new version, two missed it when the app filed ₩45,000 as ₩5,000. That part still isn't solved.
 
-[Code and test results](https://github.com/dkim6878/one-screen-dashboard-eval) · [Live demo](https://one-screen-dashboard.vercel.app) (still the version from before the redesign)
+[Code and test results](https://github.com/dkim6878/one-screen-dashboard-eval) · [Live demo](https://one-screen-dashboard.vercel.app)
 
 ## Oegil
 
