@@ -35,8 +35,8 @@ Fixed rules do the math, not a language model, and each result shows the notice 
 
 ## Nature Housing
 
-A new website for a homebuilding company in Korea, and the system its staff will use to post houses and photos and answer inquiries without a developer. It hasn't launched yet, so the code is private.
+A live website ([naturehousing.co.kr](https://www.naturehousing.co.kr)) for a homebuilding company in Korea, built with a role-based admin portal so staff post houses, photos, and updates without a developer, alongside a live budget pipeline parsing vendor quotes and invoices with human approval. The company site and admin code are private.
 
-One part is public: an agent that sorts the crew's job-site photos and puts the good ones in website drafts, where a person approves every one. Claude answers fixed questions about each photo, and plain code decides where it goes. In tests it recognized only about half of the finished rooms and got too many build stages wrong, so staff pick the stage themselves. It works in testing and isn't connected to the company's work app yet.
+One part is public: an agent connected to the company's work app (Flow) that sorts the crew's job-site photos and puts usable candidates into website drafts, where a person approves every one. Claude answers fixed questions about each photo, and plain code decides where it goes. In testing it recognized only about half of the finished rooms and missed the accuracy bar on build stages, so automated stage tagging stays off and staff pick the stage themselves.
 
-[Code and test results](https://github.com/dkim6878/job-site-photo-agent)
+[Code and test results](https://github.com/dkim6878/job-site-photo-agent) · [Live site](https://www.naturehousing.co.kr)
